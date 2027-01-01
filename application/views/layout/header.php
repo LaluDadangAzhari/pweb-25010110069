@@ -50,8 +50,13 @@
         <div class="sidebar-wrapper">
             <nav class="mt-2">
                 <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview">
-                    <!-- Menu Kategori ditambahkan di commit 04, menu Produk di commit 05 -->
-                </ul>
+                     <li class="nav-item">
+                        <a href="<?= site_url('kategori') ?>" class="nav-link <?= $this->uri->segment(1) === 'kategori' ? 'active' : '' ?>">
+                            <i class="nav-icon bi bi-tags"></i>
+                            <p>Kategori</p>
+                        </a>
+                    </li>
+                    <!-- Menu Produk ditambahkan di commit 05 -->
             </nav>
         </div>
     </aside>

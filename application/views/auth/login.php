@@ -3,15 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login | Toko Produk</title>
+    <title>Login | Rinjani Gear</title>
     <link rel="stylesheet" href="<?= base_url('assets/css/bootstrap-icons.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/adminlte.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/app.css') ?>">
 </head>
-<body class="login-page bg-body-secondary">
+<body class="login-page">
 <div class="login-box">
     <div class="login-logo">
-        <b>Toko</b> Produk
+        <i class="bi bi-compass login-brand-icon"></i>
+        <b>Rinjani</b> Gear
     </div>
     <div class="card">
         <div class="card-body login-card-body">

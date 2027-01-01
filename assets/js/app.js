@@ -48,3 +48,12 @@ document.addEventListener('submit', function (e) {
         }
     });
 });
+
+// Validasi di browser (klien) untuk form kategori, tampilan error ala Bootstrap
+$('#form-kategori').validate({
+    errorElement: 'div',
+    errorClass: 'invalid-feedback',
+    highlight: function (el) { $(el).addClass('is-invalid'); },
+    unhighlight: function (el) { $(el).removeClass('is-invalid'); },
+    errorPlacement: function (error, el) { error.insertAfter(el); }
+});
