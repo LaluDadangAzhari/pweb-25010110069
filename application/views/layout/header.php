@@ -26,6 +26,17 @@
                     </a>
                 </li>
             </ul>
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item me-3">
+                    <i class="bi bi-person-circle"></i>
+                    <?= html_escape($this->session->userdata('user_name')) ?>
+                </li>
+                <li class="nav-item">
+                    <a href="<?= site_url('auth/logout') ?>" class="btn btn-outline-danger btn-sm">
+                        <i class="bi bi-box-arrow-right"></i> Logout
+                    </a>
+                </li>
+            </ul>
         </div>
     </nav>
 
